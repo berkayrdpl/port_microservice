@@ -1,0 +1,6 @@
+com/example/reservationservice/reservation/ReservationService.class
+com/example/reservationservice/reservation/ReservationController.class
+com/example/reservationservice/reservation/ReservationController$AvailabilityResponse.class
+com/example/reservationservice/reservation/Reservation.class
+com/example/reservationservice/reservation/ReservationRepository.class
+com/example/reservationservice/ReservationServiceApplication.class

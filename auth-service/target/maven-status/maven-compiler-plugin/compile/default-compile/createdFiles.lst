@@ -1,0 +1,7 @@
+com/example/authservice/user/User.class
+com/example/authservice/user/UserController.class
+com/example/authservice/auth/AuthController$LoginRequest.class
+com/example/authservice/auth/AuthController.class
+com/example/authservice/user/UserService.class
+com/example/authservice/AuthServiceApplication.class
+com/example/authservice/user/UserRepository.class

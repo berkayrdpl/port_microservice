@@ -1,0 +1,69 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: auth
+          uri: http://localhost:8081
+          predicates:
+            - Path=/auth/**
+          filters:
+            - StripPrefix=1
+        - id: berth
+          uri: http://localhost:8082
+          predicates:
+            - Path=/berth/**
+          filters:
+            - StripPrefix=1
+        - id: payment
+          uri: http://localhost:8083
+          predicates:
+            - Path=/payment/**
+          filters:
+            - StripPrefix=1
+        - id: reservation
+          uri: http://localhost:8084
+          predicates:
+            - Path=/reservation/**
+          filters:
+            - StripPrefix=1
+        - id: reporting
+          uri: http://localhost:8085
+          predicates:
+            - Path=/reporting/**
+          filters:
+            - StripPrefix=1
+        - id: notification
+          uri: http://localhost:8086
+          predicates:
+            - Path=/notification/**
+          filters:
+            - StripPrefix=1
+        - id: logging
+          uri: http://localhost:8087
+          predicates:
+            - Path=/logging/**
+          filters:
+            - StripPrefix=1
+        - id: monitoring
+          uri: http://localhost:8088
+          predicates:
+            - Path=/monitoring/**
+          filters:
+            - StripPrefix=1
+        - id: config
+          uri: http://localhost:8089
+          predicates:
+            - Path=/config/**
+          filters:
+            - StripPrefix=1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

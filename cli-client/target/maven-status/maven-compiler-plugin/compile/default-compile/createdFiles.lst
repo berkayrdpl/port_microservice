@@ -1,0 +1,11 @@
+com/example/cliclient/CliRunner$Pricing.class
+com/example/cliclient/PortCliApplication.class
+com/example/cliclient/CliRunner$ReservationDto.class
+com/example/cliclient/CliRunner$BerthDto.class
+com/example/cliclient/CliRunner$LoginRequest.class
+com/example/cliclient/CliRunner$LogRequest.class
+com/example/cliclient/CliRunner$UserDto.class
+com/example/cliclient/CliRunner$NotificationRequest.class
+com/example/cliclient/CliRunner$AvailabilityDto.class
+com/example/cliclient/CliRunner$PaymentDto.class
+com/example/cliclient/CliRunner.class
